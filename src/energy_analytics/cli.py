@@ -20,7 +20,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="energy-analytics")
     parser.add_argument("command", choices=["ingest"])
     parser.add_argument("--dataset", choices=[*DATASETS, "all"], default="all")
-    parser.add_argument("--start", help="YYYY-MM-DD, default: 3 days ago")
+    parser.add_argument("--start", help="YYYY-MM-DD, default: 1 days ago")
     parser.add_argument("--end", help="YYYY-MM-DD, default: now")
     args = parser.parse_args()
 
