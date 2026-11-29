@@ -44,7 +44,20 @@ def fetch_load(start, end) -> pd.DataFrame:
     return _finish(df)
 
 
+def fetch_generation(start, end) -> pd.DataFrame:
+    raw = _client().query_generation(COUNTRY_CODE, start=start, end=end)
+    raw.index.name = "timestamp"
+    raw.columns.names = ["psr_type", "direction"]
+    df_long = raw.stack(["psr_type", "direction"]).rename("value_mw").reset_index()
+    df = raw.reset_index().rename(columns={
+        "Forecasted Load": "forecast_load_mw",
+        "Actual Load": "actual_load_mw",
+    })
+    return _finish(df_long)
+
+
 DATASETS = {
     "day_ahead_prices": Dataset(fetch_day_ahead_prices, "raw.entsoe_day_ahead_prices", ["timestamp", "country_code"]),
     "load_and_forecast": Dataset(fetch_load, "raw.entsoe_load", ["timestamp", "country_code"]),
+    "generation": Dataset(fetch_generation, "raw.entsoe_generation", ["timestamp", "country_code"]),
 }

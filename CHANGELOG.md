@@ -6,6 +6,7 @@
 ### Added
 - Add cronjob and Macbook system power managment.
 - Add `TODO.md` list to track TODO tasks.
+- Add generation data to `source.py`.
 
 ### Changed
 - Change the single hourly price ingestion to multiple dataset ingestion e.g. load, solar, wind.

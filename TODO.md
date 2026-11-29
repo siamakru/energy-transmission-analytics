@@ -1,7 +1,7 @@
 # TODO
 
 ## Ingestion (ENTSO-E)
-- [ ] **Generation** (`feature/ingest-generation`)
+- [x] **Generation** (`feature/ingest-generation`)
   - `query_generation`: flatten multi-level columns to long format (`psr_type`, `value`)
   - Key: `(timestamp, country_code, psr_type)`
 - [ ] **Load forecast** (`feature/ingest-load-forecast`)
@@ -21,3 +21,4 @@
 ## Later
 - [ ] Month-by-month chunking for backfills
 - [ ] dbt staging models for each raw table
+- [ ] Pivot generation data to wide table in gold layer - If required

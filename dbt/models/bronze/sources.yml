@@ -6,3 +6,4 @@ sources:
     tables:
       - name: entsoe_day_ahead_prices
       - name: entsoe_load
+      - name: entsoe_generation
