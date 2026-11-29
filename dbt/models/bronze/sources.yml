@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: entsoe
+    schema: raw
+    tables:
+      - name: entsoe_day_ahead_prices
+      - name: entsoe_load

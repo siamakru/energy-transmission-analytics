@@ -1,0 +1,7 @@
+energy_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: /Users/siamak-ru/Documents/dev_projects/energy_analytics/data/warehouse.duckdb
+      threads: 1
