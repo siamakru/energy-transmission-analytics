@@ -7,3 +7,5 @@ sources:
       - name: entsoe_day_ahead_prices
       - name: entsoe_load
       - name: entsoe_generation
+      - name: entsoe_installed_capacity
+      - name: entsoe_crossborder_flows

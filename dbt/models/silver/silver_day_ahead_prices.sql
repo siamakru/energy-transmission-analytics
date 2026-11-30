@@ -1,6 +1,6 @@
-select
-    timestamp,
-    country_code,
-    price_eur_mwh,
-    ingested_at
-from {{ source('entsoe', 'entsoe_day_ahead_prices') }}
+{{ resample_hourly(
+    source('entsoe', 'entsoe_day_ahead_prices'),
+    ts_col='timestamp',
+    value_cols=['price_eur_mwh'],
+    group_cols=['country_code']
+) }}
