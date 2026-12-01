@@ -20,3 +20,4 @@
 - [ ] dbt staging models for each raw table
 - [ ] Pivot generation data to wide table in gold layer - If required
 - [ ] Creat profiles.yml file
+- [ ] Creat dbt_project.yml file
