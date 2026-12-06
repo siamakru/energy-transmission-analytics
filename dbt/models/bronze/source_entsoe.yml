@@ -4,7 +4,7 @@ sources:
   - name: entsoe
     schema: raw
     tables:
-      - name: entsoe_day_ahead_prices
+      - name: entsoe_prices
       - name: entsoe_load
       - name: entsoe_generation
       - name: entsoe_installed_capacity

@@ -1,20 +1,22 @@
 Welcome to your new dbt project!
 
-### Install dbt packages
+### Run dbt
 
-From the repository root, run:
+From the repository root, change into the dbt project directory and point
+dbt to the profile stored there:
+
+Install the packages listed in `packages.yml`:
 
 ```bash
-dbt deps --project-dir dbt
+dbt deps
 ```
 
-This installs the packages listed in `dbt/packages.yml` into `dbt/dbt_packages/`.
+Run the models and tests:
 
-### Using the starter project
-
-Try running the following commands:
-- dbt run
-- dbt test
+```bash
+dbt run
+dbt test
+```
 
 
 ### Resources:

@@ -83,7 +83,7 @@ def fetch_crossborder_flows(start, end) -> pd.DataFrame:
 
 
 DATASETS = {
-    "day_ahead_prices": Dataset(fetch_day_ahead_prices, "raw.entsoe_day_ahead_prices", ["timestamp", "country_code"]),
+    "day_ahead_prices": Dataset(fetch_day_ahead_prices, "raw.entsoe_prices", ["timestamp", "country_code"]),
     "load_and_forecast": Dataset(fetch_load, "raw.entsoe_load", ["timestamp", "country_code"]),
     "generation": Dataset(fetch_generation, "raw.entsoe_generation", ["timestamp", "country_code"]),
     "installed_capacity": Dataset(fetch_installed_capacity, "raw.entsoe_installed_capacity", ["year", "psr_type", "country_code"]),

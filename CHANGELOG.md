@@ -9,9 +9,12 @@
 - Add generation data to `source.py`.
 - Add ingestion functions for generation capacity and cross-border flows.
 - Add macro for hourly resampling.
+- Add entose silvar layer models.
+- Add `packages.yml` to install dbt packages.
 
 ### Changed
 - Change the single hourly price ingestion to multiple dataset ingestion e.g. load, solar, wind.
+- Change `README.md` file to document runnning dbt commands.
 
 ## [0.1.0] - 2026-11-26
 
