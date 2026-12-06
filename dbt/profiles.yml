@@ -5,3 +5,8 @@ energy_analytics:
       type: duckdb
       path: /Users/siamak-ru/Documents/dev_projects/energy_analytics/data/warehouse.duckdb
       threads: 1
+
+    ci:
+      type: duckdb
+      path: "{{ env_var('DUCKDB_PATH') }}"
+      threads: 1
