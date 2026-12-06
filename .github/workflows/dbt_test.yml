@@ -8,13 +8,18 @@ on:
 jobs:
   dbt:
     runs-on: ubuntu-latest
+
+    env:
+      ENTSOE_API_TOKEN: ${{ secrets.ENTSOE_API_TOKEN }}
+      PYTHONPATH: src
+
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - run: pip install dbt-duckdb
-      - run: make ingest
-      - run: dbt deps --project-dir dbt
-      - run: dbt build --project-dir dbt --target prod
+      - run: pip install dbt-duckdb pandas duckdb python-dotenv entsoe-py
+      - run: python -m energy_analytics.cli ingest
+      - run: dbt deps --project-dir dbt --profiles-dir dbt
+      - run: dbt build --project-dir dbt --profiles-dir dbt --target dev
