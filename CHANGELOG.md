@@ -12,6 +12,7 @@
 - Add entose silvar layer models.
 - Add `packages.yml` to install dbt packages.
 - Add `_entsoe.yml` to document and define test for silver models.
+- Add `dbt_test.yml` to schedual the github worflow.
 
 ### Changed
 - Change the single hourly price ingestion to multiple dataset ingestion e.g. load, solar, wind.
