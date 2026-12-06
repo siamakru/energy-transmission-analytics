@@ -1,0 +1,93 @@
+version: 2
+
+models:
+  - name: capacity
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - year
+              - country_code
+              - psr_type
+    columns:
+      - name: year
+        data_tests:
+          - not_null
+      - name: country_code
+        data_tests:
+          - not_null
+      - name: psr_type
+        data_tests:
+          - not_null
+
+  - name: flow
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - timestamp
+              - from_zone
+              - to_zone
+    columns:
+      - name: timestamp
+        data_tests:
+          - not_null
+      - name: from_zone
+        data_tests:
+          - not_null
+      - name: to_zone
+        data_tests:
+          - not_null
+
+  - name: generation
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - timestamp
+              - country_code
+              - psr_type
+              - direction
+    columns:
+      - name: timestamp
+        data_tests:
+          - not_null
+      - name: country_code
+        data_tests:
+          - not_null
+      - name: psr_type
+        data_tests:
+          - not_null
+      - name: direction
+        data_tests:
+          - not_null
+
+  - name: load
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - timestamp
+              - country_code
+    columns:
+      - name: timestamp
+        data_tests:
+          - not_null
+      - name: country_code
+        data_tests:
+          - not_null
+
+  - name: prices
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - timestamp
+              - country_code
+    columns:
+      - name: timestamp
+        data_tests:
+          - not_null
+      - name: country_code
+        data_tests:
+          - not_null
