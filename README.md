@@ -1,5 +1,15 @@
 Welcome to your new dbt project!
 
+### Install dbt packages
+
+From the repository root, run:
+
+```bash
+dbt deps --project-dir dbt
+```
+
+This installs the packages listed in `dbt/packages.yml` into `dbt/dbt_packages/`.
+
 ### Using the starter project
 
 Try running the following commands:
