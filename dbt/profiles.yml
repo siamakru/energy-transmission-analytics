@@ -9,4 +9,5 @@ energy_analytics:
     ci:
       type: duckdb
       path: "{{ env_var('DUCKDB_PATH') }}"
+      motherduck_token: "{{ env_var('motherduck_token') }}"
       threads: 1
