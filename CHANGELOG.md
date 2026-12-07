@@ -13,6 +13,7 @@
 - Add `packages.yml` to install dbt packages.
 - Add `_entsoe.yml` to document and define test for silver models.
 - Add `dbt_test.yml` to schedual the github worflow.
+- Configure CI to ingest data and build dbt models in MotherDuck.
 
 ### Changed
 - Change the single hourly price ingestion to multiple dataset ingestion e.g. load, solar, wind.
