@@ -1,4 +1,4 @@
-Welcome to your new dbt project!
+This project aims to gather important energy generation and transition KPIs to explore new features and create interactive visuallization.
 
 ### Run dbt
 
